@@ -1,0 +1,9 @@
+prefix=/home/ubuntu/VLA/cyclonedds-install
+includedir=${prefix}/include
+libdir=${prefix}/lib
+
+Name: CycloneDDS
+Description: Eclipse Cyclone DDS library
+Version: 11.0.0
+Libs: -L${libdir} -lddsc
+Cflags: -I${includedir}

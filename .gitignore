@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# Build / caches
+*.log
+*.tmp
+*.cache
+.cache/
+
+# Large generated artifacts
+logs/
+models/
+results/
+outputs/
+checkpoints/
+**/checkpoints/
+**/*.pt
+**/*.pth
+**/*.bin
+**/*.safetensors
+**/*.onnx
+**/*.ckpt
+**/*.h5
+
+# Data / media artifacts
+**/*.mp4
+**/*.gif
+**/*.cast
+**/*.zip
+**/*.tar
+**/*.tar.gz
+**/*.7z
+**/*.npz
+**/*.npy
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
